@@ -7,6 +7,7 @@ Affiche la première pizza avec ses ingrédients
 <img width="548" height="220" alt="partie_1" src="https://github.com/user-attachments/assets/20cef3f5-eb25-421b-8038-d109a60f02a7" />
 
 Séparation du titre et de ses ingrédients
+
 <img width="548" height="220" alt="partie_1_découper" src="https://github.com/user-attachments/assets/27e404a4-6f53-4006-b47b-f9737bdfadce" />
 
 Affiche la deuxième pizza avec ses ingrédients
