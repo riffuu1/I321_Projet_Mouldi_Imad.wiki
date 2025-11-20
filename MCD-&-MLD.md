@@ -6,4 +6,4 @@
 
 # MLD
 
-<img width="822" height="562" alt="image" src="https://github.com/user-attachments/assets/cf643f14-194f-4c97-91b8-46ece42defce" />
+<img width="1102" height="730" alt="image" src="https://github.com/user-attachments/assets/b98e5c02-fe5d-477d-be28-c6758cf70040" />
